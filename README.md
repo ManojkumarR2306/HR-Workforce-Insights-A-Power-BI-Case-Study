@@ -63,6 +63,12 @@ Automated reporting processes — reducing manual effort by 20%
 >## Attendance Concerns → Ayanna (58.9%) and Ana showed patterns of absenteeism
 
 
+## DashBoard ##
+
+<img width="945" height="526" alt="Screenshot 2025-08-26 194057" src="https://github.com/user-attachments/assets/2db1a70f-e8e5-470d-8ecb-da7d3a98d2cc" />
+
+
+
 ##  🚀 Project Impact ## 
 
  This solution went beyond just visuals—it empowered HR to act:
