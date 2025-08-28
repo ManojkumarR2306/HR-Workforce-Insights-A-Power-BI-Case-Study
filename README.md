@@ -1,4 +1,4 @@
-📈 HR Workforce Insights – A Power BI Case Study
+## 📈 Unlocking Atliq HR Insights: A Power BI Journey ##
 Transforming spreadsheets into strategic decisions 💼
 
 ## Project Overview ## 
